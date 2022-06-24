@@ -10,7 +10,7 @@
 
 ## ptext などに縦中横を入れる
 
-縦中横にしたい文字を <tcy>～</tcy> で囲う
+縦中横にしたい文字を &lt;tcy&gt;～&lt;/tcy&gt; で囲う
 ```
 [ptext text="文字列<tcy>!!</tcy>"]
 ```
