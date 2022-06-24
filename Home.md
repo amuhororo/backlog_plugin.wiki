@@ -10,3 +10,8 @@
 | mc_font | [font] タグで指定したスタイルをバックログにも反映します | 有 |
 | mc_glink | [glink] のテキストをバックログにも入れます | 無 |
 | [mc_tcy](https://github.com/amuhororo/backlog_plugin/wiki/mc_tcy) | 縦書き時に縦中横を使う事ができます。ログにも入ります | 無 |
+
+## 使い方
+
+
+
