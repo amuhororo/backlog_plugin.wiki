@@ -16,7 +16,11 @@
 2. `first.ks` 等に下記コードを記述しプラグインを読み込みます。  
    
    ``` ks
-   [plugin name="プラグイン名"]
+   [plugin name="backlog"]
+   [plugin name="mc_ruby"]
+   [plugin name="mc_font"]
+   [plugin name="mc_glink"]
+   [plugin name="mc_tcy"]
    ```
 3. パラメータはプラグイン別の使い方を参照してください。
 
