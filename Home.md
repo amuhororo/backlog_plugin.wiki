@@ -3,13 +3,13 @@
 バックログプラグインは、5つのプラグインに分かれています。  
 必要な機能のみを使う事ができます。
 
-| プラグイン名 | 説明 | 改造有無 |
+| プラグイン名 | 説明 | 改造 |
 | --- | --- | --- |
-| backlog | バックログを整形します | 有 |
-| mc_ruby | ルビをバックログにも反映します | 無 |
-| mc_font | [font] タグで指定したスタイルをバックログにも反映します | 有 |
-| [mc_glink](https://github.com/amuhororo/backlog_plugin/wiki/mc_glink) | [glink] のテキストをバックログにも入れます | 無 |
-| [mc_tcy](https://github.com/amuhororo/backlog_plugin/wiki/mc_tcy) | 縦書き時に縦中横を使う事ができます。ログにも入ります | 無 |
+| backlog | バックログを整形します | ○ |
+| mc_ruby | ルビをバックログにも反映します | - |
+| mc_font | [font] タグで指定したスタイルをバックログにも反映します | ○ |
+| [mc_glink](https://github.com/amuhororo/backlog_plugin/wiki/mc_glink) | [glink] のテキストをバックログにも入れます | - |
+| [mc_tcy](https://github.com/amuhororo/backlog_plugin/wiki/mc_tcy) | 縦書き時に縦中横を使う事ができます。ログにも入ります | - |
 
 ## インストール方法
 1. 使用するプラグインのフォルダを、`「data/other/plugin/」` へ入れてください。
